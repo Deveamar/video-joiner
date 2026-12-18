@@ -1,0 +1,17 @@
+﻿[package]
+name = "video-joiner"
+version = "0.1.0"
+edition = "2021"
+description = "Une varios videos respetando su resolucion y calidad, con pantalla de titulo y fundidos a negro"
+
+[[bin]]
+name = "video-joiner"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 2
+lto = true
+codegen-units = 1
+
+[build-dependencies]
+winres = "0.1"
