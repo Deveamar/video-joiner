@@ -1,7 +1,7 @@
 Add-Type -AssemblyName System.Drawing
 
-$src = "D:\DESCARGAS\BULK\TEST\video-joiner\assets\icon256.png"
-$out = "D:\DESCARGAS\BULK\TEST\video-joiner\assets\icon.ico"
+$src = Join-Path $PSScriptRoot "icon256.png"
+$out = Join-Path $PSScriptRoot "icon.ico"
 $sizes = @(16, 24, 32, 48, 64, 128, 256)
 
 $base = [System.Drawing.Image]::FromFile($src)

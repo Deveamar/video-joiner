@@ -15,7 +15,8 @@ de cada uno, con:
 
 ## Ejecutable autonomo
 
-`D:\DESCARGAS\BULK\TEST\video-joiner.exe` (~62 MB) es autonomo:
+`video-joiner.exe` (~62 MB, disponible en
+[Releases](https://github.com/Deveamar/video-joiner/releases)) es autonomo:
 
 - Lleva **ffmpeg incrustado** dentro del propio .exe (build estatico, sin
   DLLs externas) y lo extrae una sola vez en
